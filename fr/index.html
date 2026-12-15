@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0a192f" />
+  <meta name="theme-color" content="#f6fcf7" />
 
   <!-- Primary SEO -->
   <title>Mohamed Reda Benlakehal — Ingénieur Logiciel (Node.js & AWS)</title>
@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://redabenlakehal.github.io/portfolio/og-image.png" />
 
   <!-- Favicon (inline SVG monogram) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a192f'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='46' font-weight='700' fill='%2364ffda' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23141a3a'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='46' font-weight='700' fill='%23c0de17' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
 
   <!-- Structured data for search engines -->
   <script type="application/ld+json">
@@ -50,7 +50,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../style.css" />
 
   <!-- Analytics: GoatCounter (privacy-friendly, no cookies, GDPR-safe without a banner).
@@ -62,313 +62,312 @@
 
   <!-- Navigation -->
   <header class="nav" id="nav">
-    <a href="#top" class="nav__logo">MRB<span>.</span></a>
+    <a href="#top" class="nav__logo"><span class="nav__logo-mark">&lt;/&gt;</span> Reda Benlakehal</a>
     <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+      <a href="#clients">Clients</a>
+      <a href="#projects">Études de cas</a>
+      <a href="#method">Méthode</a>
       <a href="#about">À propos</a>
-      <a href="#experience">Expérience</a>
-      <a href="#projects">Projets</a>
-      <a href="#education">Formation</a>
+      <a href="#experience">Parcours</a>
       <a href="#skills">Compétences</a>
-      <a href="#contact">Contact</a>
       <a href="../" class="nav__lang" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
-      <a href="https://www.linkedin.com/in/mohamed-reda-benlakehal" class="nav__cta" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#contact" class="nav__cta">Discutons</a>
     </nav>
-    <div class="nav__actions">
-      <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème" title="Basculer clair / sombre">
-        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
-        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
-      </button>
-      <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <!-- Hero -->
   <section class="hero" id="top">
     <div class="hero__inner">
-      <p class="hero__eyebrow">Bonjour, je m'appelle</p>
-      <h1 class="hero__title">Mohamed Reda Benlakehal.</h1>
-      <h2 class="hero__subtitle">Je conçois des backends robustes &amp; des produits full-stack.</h2>
+      <p class="hero__eyebrow">Mohamed Reda Benlakehal · Ingénieur Logiciel · Paris &amp; Remote</p>
+      <h1 class="hero__title">Des backends robustes et évolutifs, pour des produits qui durent</h1>
       <p class="hero__text">
-        Je suis Ingénieur Logiciel à Paris — full-stack à dominante backend,
-        spécialisé en <strong>Node.js</strong> et <strong>AWS</strong>.
-        J'attache une grande importance aux systèmes bien conçus : Architecture
-        Clean &amp; Hexagonale, Domain-Driven Design et Test-Driven Development.
-        Dernièrement <strong>Tech Lead</strong> chez Tilia / BNP Personal Finance.
+        Ingénieur full-stack à dominante backend — Node.js, TypeScript et AWS,
+        de l'architecture à la mise en production. Architecture Clean &amp;
+        Hexagonale, DDD et TDD, avec une expérience de Tech Lead chez
+        Tilia / BNP Personal Finance.
       </p>
       <div class="hero__cta">
-        <a href="#projects" class="btn btn--primary">Voir mes projets</a>
-        <a href="https://www.linkedin.com/in/mohamed-reda-benlakehal" class="btn btn--ghost" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="#contact" class="btn btn--primary">Parler de votre projet</a>
+        <a href="#projects" class="btn btn--ghost">Voir les études de cas →</a>
       </div>
       <div class="hero__meta">
-        <span class="hero__status"><span class="dot"></span> Ouvert aux opportunités</span>
-        <span aria-hidden="true">·</span>
-        <span>📍 Paris, France</span>
+        <span><span class="tick">✓</span> 6+ ans d'expérience</span>
+        <span><span class="tick">✓</span> TypeScript &amp; AWS serverless</span>
+        <span><span class="tick">✓</span> Paris · Remote</span>
       </div>
     </div>
-    <div class="hero__scroll" aria-hidden="true"><span></span><p>défiler</p></div>
   </section>
 
   <main id="main">
-    <!-- About -->
-    <section class="section" id="about">
-      <div class="section__head">
-        <span class="section__num">01.</span>
-        <h2 class="section__title">À propos de moi</h2>
-        <span class="section__rule"></span>
-      </div>
-      <div class="about">
-        <div class="about__text">
-          <p>
-            Je suis ingénieur logiciel full-stack avec une forte orientation
-            backend, travaillant principalement dans les écosystèmes Node.js et
-            AWS. Ces dernières années, j'ai livré des plateformes SaaS, des
-            applications serverless et des outils de traitement de données — de
-            l'architecture initiale jusqu'à la production, en passant par le
-            renforcement de la sécurité et le leadership technique.
-          </p>
-          <p>
-            Chez <strong>Tilia / BNP Personal Finance</strong>, j'ai évolué de
-            développeur full-stack vers un rôle de <strong>Tech Lead</strong> —
-            responsable des décisions d'architecture, des revues de code, de la
-            CI/CD, de la sécurité avec des pentesteurs et du mentorat, tout en
-            construisant une application serverless de zéro avec Node.js, Angular
-            et AWS.
-          </p>
-          <p>
-            Titulaire d'un Master en développement web &amp; mobile de l'ESTIAM
-            (Paris), je suis animé par le design logiciel propre et l'amélioration
-            continue. Les technologies que j'utilise le plus :
-          </p>
-          <ul class="about__list">
-            <li>Node.js / Nest.js</li>
-            <li>TypeScript</li>
-            <li>AWS (serverless)</li>
-            <li>React &amp; Angular</li>
-            <li>Archi. Clean / Hexagonale</li>
-            <li>TDD &amp; CI/CD</li>
-          </ul>
-        </div>
-        <div class="about__aside">
-          <div class="about__portrait-frame">
-            <!-- To use a real photo: replace the div below with
-                 <img src="../me.jpg" alt="Mohamed Reda Benlakehal" /> -->
-            <div class="about__portrait-img" aria-label="Portrait (photo à venir)">MRB</div>
-          </div>
-          <div class="stats">
-            <div class="stat"><span class="stat__num">6+</span><span class="stat__label">années de développement</span></div>
-            <div class="stat"><span class="stat__num">10+</span><span class="stat__label">projets livrés</span></div>
-            <div class="stat"><span class="stat__num">Tech</span><span class="stat__label">Lead — expérience</span></div>
-          </div>
-        </div>
+    <!-- Clients -->
+    <section class="section section--center" id="clients">
+      <h2 class="section__title">Des équipes qui m'ont fait confiance</h2>
+      <p class="section__sub">J'interviens directement auprès des équipes produit et métier, du conseil à la réalisation technique.</p>
+      <div class="logos">
+        <div class="logo-card"><strong>BNP Personal Finance</strong><span>Tilia — assistance aux aidants</span></div>
+        <div class="logo-card"><strong>42C</strong><span>Conseil &amp; ingénierie</span></div>
+        <div class="logo-card"><strong>France Média Monde</strong><span>Médias internationaux</span></div>
+        <div class="logo-card"><strong>Streamix</strong><span>Plateforme SaaS média</span></div>
+        <div class="logo-card"><strong>PixT</strong><span>Plateforme créative blockchain</span></div>
+        <div class="logo-card"><strong>WI-TECH Group</strong><span>Services backend</span></div>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section class="section" id="experience">
-      <div class="section__head">
-        <span class="section__num">02.</span>
-        <h2 class="section__title">Mon parcours</h2>
-        <span class="section__rule"></span>
-      </div>
-      <div class="timeline">
-        <div class="tl">
-          <div class="tl__dot"></div>
-          <div class="tl__body">
-            <div class="tl__head">
-              <h3>Développeur Full Stack → Tech Lead</h3>
-              <span class="tl__date">Oct. 2022 – Mars 2025</span>
-            </div>
-            <p class="tl__org">Tilia pour les aidants · BNP Personal Finance</p>
-            <p class="tl__desc">
-              Construction de zéro d'une plateforme serverless d'assistance aux
-              aidants (Node.js, Angular, AWS). Évolution de l'architecture backend
-              pour la scalabilité, mise en place de la CI/CD et de contrôles de
-              sécurité automatisés, collaboration avec des pentesteurs, et
-              leadership de l'équipe en tant que Tech Lead : revues de code,
-              mentorat et décisions techniques.
-            </p>
-            <ul class="tags"><li>Node.js</li><li>Angular</li><li>AWS Serverless</li><li>DynamoDB</li><li>CI/CD</li></ul>
-          </div>
-        </div>
-        <div class="tl">
-          <div class="tl__dot"></div>
-          <div class="tl__body">
-            <div class="tl__head">
-              <h3>Développeur Full Stack</h3>
-              <span class="tl__date">Depuis 2019</span>
-            </div>
-            <p class="tl__org">42C</p>
-            <p class="tl__desc">
-              Développement full-stack sur des projets clients, avec des solutions
-              web et cloud centrées sur une architecture propre et un code
-              maintenable et bien testé.
-            </p>
-            <ul class="tags"><li>TypeScript</li><li>Nest.js</li><li>React</li><li>AWS</li></ul>
-          </div>
-        </div>
-        <div class="tl">
-          <div class="tl__dot"></div>
-          <div class="tl__body">
-            <div class="tl__head">
-              <h3>Développeur Backend</h3>
-              <span class="tl__date">Avr. 2019 – Sept. 2019</span>
-            </div>
-            <p class="tl__org">WI-TECH Group</p>
-            <p class="tl__desc">
-              Développement backend — conception et maintenance de services côté
-              serveur et d'APIs.
-            </p>
-            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>APIs REST</li></ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects -->
+    <!-- Études de cas -->
     <section class="section" id="projects">
-      <div class="section__head">
-        <span class="section__num">03.</span>
-        <h2 class="section__title">Projets sélectionnés</h2>
-        <span class="section__rule"></span>
-      </div>
+      <p class="section__eyebrow">Résultats clients</p>
+      <h2 class="section__title">Études de cas</h2>
+      <p class="section__sub">Des missions concrètes, de l'architecture à la mise en production. Voilà ce que nous avons livré ensemble.</p>
 
-      <!-- Featured -->
-      <article class="feature">
-        <div class="feature__body">
-          <p class="feature__eyebrow">À la une · 2025 – aujourd'hui</p>
-          <h3 class="feature__title">Streamix</h3>
-          <div class="feature__panel">
-            <p>
-              Une plateforme SaaS de gestion et d'orchestration de contenus qui
-              aide les entreprises à centraliser, structurer et diffuser leurs
-              médias sur les canaux numériques. J'ai conçu des architectures
-              <strong>Clean &amp; Hexagonales</strong> robustes, intégré HubSpot
-              via API avec des webhooks temps réel pour le traitement
-              d'événements, et implémenté le transcodage vidéo multi-format
-              (HLS, MP4) avec AWS Elemental MediaConvert. Qualité de code suivie
-              avec CodeScene ; livraison assistée par IA pour accélérer le
-              développement.
-            </p>
-          </div>
-          <ul class="tags tags--accent"><li>React</li><li>Nest.js</li><li>TypeScript</li><li>AWS ECS/Lambda</li><li>MediaConvert</li><li>CDK</li></ul>
+      <article class="case">
+        <div class="case__visual case__visual--mint">
+          <span class="case__brand">Streamix · 2025 – aujourd'hui</span>
+          <span class="case__hook">Une plateforme pour orchestrer tous vos médias.</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tags">SaaS · Média · AWS</p>
+          <h3>Streamix : orchestration de contenus avec transcodage vidéo multi-format</h3>
+          <p>
+            Une plateforme SaaS pour centraliser, structurer et diffuser les
+            médias sur les canaux numériques. Architecture Clean &amp;
+            Hexagonale, intégration HubSpot avec webhooks temps réel, et
+            transcodage HLS/MP4 avec AWS Elemental MediaConvert. Qualité de
+            code suivie avec CodeScene.
+          </p>
+          <ul class="case__tech"><li>React</li><li>Nest.js</li><li>TypeScript</li><li>AWS ECS/Lambda</li><li>MediaConvert</li><li>CDK</li></ul>
         </div>
       </article>
 
-      <article class="feature feature--reverse">
-        <div class="feature__body">
-          <p class="feature__eyebrow">À la une · 2022 – 2025</p>
-          <h3 class="feature__title">Tilia — BNP Personal Finance</h3>
-          <div class="feature__panel">
-            <p>
-              Un service d'assistance dédié aux aidants et aux personnes en perte
-              d'autonomie. J'ai construit de zéro une application full-stack
-              <strong>serverless</strong>, fait évoluer le backend pour la
-              scalabilité et la maintenabilité, optimisé les performances des APIs
-              et de DynamoDB, renforcé la sécurité avec des pentesteurs, et
-              contribué aux applications mobiles (iOS / Android). En tant que Tech
-              Lead : revues de code, mentorat et responsabilité de l'architecture.
-            </p>
-          </div>
-          <ul class="tags tags--accent"><li>Node.js</li><li>Angular</li><li>AWS Lambda</li><li>DynamoDB</li><li>Kotlin / Swift</li><li>SonarQube</li></ul>
+      <article class="case">
+        <div class="case__visual case__visual--navy">
+          <span class="case__brand">Tilia · BNP Personal Finance</span>
+          <span class="case__hook">Une plateforme serverless pour les aidants, construite de zéro.</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tags">Serverless · Sécurité · Tech Lead</p>
+          <h3>Tilia : du premier commit à la production, puis le lead de l'équipe</h3>
+          <p>
+            Un service d'assistance dédié aux aidants et aux personnes en perte
+            d'autonomie. Application serverless full-stack construite de zéro,
+            performances API &amp; DynamoDB optimisées, sécurité renforcée avec
+            des pentesteurs, contributions aux apps iOS/Android — puis
+            architecture, revues de code et mentorat en tant que Tech Lead.
+          </p>
+          <ul class="case__tech"><li>Node.js</li><li>Angular</li><li>AWS Lambda</li><li>DynamoDB</li><li>Kotlin / Swift</li><li>SonarQube</li></ul>
         </div>
       </article>
 
-      <!-- Grid of other projects -->
-      <div class="projects">
-        <article class="card">
-          <div class="card__top">
-            <span class="card__folder">📁</span>
-            <div class="card__links">
-              <a href="https://pixt.cloud" target="_blank" rel="noopener" aria-label="Site en ligne">↗</a>
-            </div>
-          </div>
-          <h3 class="card__title">PixT</h3>
-          <p class="card__desc">
+      <article class="case">
+        <div class="case__visual case__visual--lav">
+          <span class="case__brand">PixT · pixt.cloud</span>
+          <span class="case__hook">Valoriser équitablement le travail des photographes.</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tags">Blockchain · Paiements · Conception d'API</p>
+          <h3>PixT : une plateforme éthique pour les créateurs, avec Stripe et S3</h3>
+          <p>
             Une plateforme basée sur la blockchain qui valorise le travail des
-            photographes et garantit des pratiques éthiques pour les créateurs.
-            Contribution à l'architecture, conception &amp; documentation d'APIs
-            REST, intégration des paiements Stripe et du stockage AWS S3.
+            photographes et garantit des pratiques éthiques. Contribution à
+            l'architecture, conception et documentation des APIs REST,
+            intégration des paiements Stripe et du stockage AWS S3.
           </p>
-          <ul class="card__tech"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Stripe</li></ul>
-        </article>
+          <ul class="case__tech"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Stripe</li><li>AWS S3</li></ul>
+          <div class="case__actions">
+            <a class="btn btn--ghost btn--sm" href="https://pixt.cloud" target="_blank" rel="noopener">pixt.cloud ↗</a>
+          </div>
+        </div>
+      </article>
 
-        <article class="card">
-          <div class="card__top"><span class="card__folder">📁</span><span class="card__badge">2021</span></div>
-          <h3 class="card__title">France Média Monde — Web ASRUN</h3>
-          <p class="card__desc">
+      <article class="case">
+        <div class="case__visual case__visual--cyan">
+          <span class="case__brand">France Média Monde · 2021</span>
+          <span class="case__hook">Des logs de diffusion transformés en données exploitables.</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tags">Outillage data · Média</p>
+          <h3>Web ASRUN : ingérer les logs de diffusion dans une base interrogeable</h3>
+          <p>
             Un outil d'ingestion de fichiers de logs vers une base SQL, avec
-            restitution côté client et filtres avancés. Conception de la base de
-            données, modèles de données avec TypeORM, et API REST documentée avec
-            Swagger.
+            restitution côté client et filtres avancés. Conception de la base
+            de données, modèles de données avec TypeORM, et API REST documentée
+            avec Swagger.
           </p>
-          <ul class="card__tech"><li>Python</li><li>Nest.js</li><li>Angular</li><li>PostgreSQL</li></ul>
-        </article>
+          <ul class="case__tech"><li>Python</li><li>Nest.js</li><li>Angular</li><li>PostgreSQL</li><li>TypeORM</li></ul>
+        </div>
+      </article>
 
-        <article class="card">
-          <div class="card__top"><span class="card__folder">📁</span><span class="card__badge">2020</span></div>
-          <h3 class="card__title">ORK-IMMO</h3>
-          <p class="card__desc">
-            Une solution d'analyse de dossiers de location immobilière, réduisant
-            les interventions manuelles et automatisant le traitement des données.
-            Implémentation de nouvelles fonctionnalités et amélioration /
-            optimisation de l'existant.
+      <article class="case">
+        <div class="case__visual case__visual--sand">
+          <span class="case__brand">ORK-IMMO · 2020</span>
+          <span class="case__hook">Moins de contrôle manuel, plus d'automatisation.</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tags">PropTech · Automatisation</p>
+          <h3>ORK-IMMO : automatiser l'analyse des dossiers de location</h3>
+          <p>
+            Une solution d'analyse de dossiers de location immobilière,
+            réduisant les interventions manuelles et automatisant le traitement
+            des données. Nouvelles fonctionnalités et optimisation de
+            l'existant.
           </p>
-          <ul class="card__tech"><li>Angular</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
-        </article>
+          <ul class="case__tech"><li>Angular</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+        </div>
+      </article>
 
-        <article class="card">
-          <div class="card__top"><span class="card__folder">📁</span><span class="card__badge">2019</span></div>
-          <h3 class="card__title">Alabali</h3>
-          <p class="card__desc">
-            Une marketplace collaborative mettant en relation particuliers
-            acheteurs et vendeurs. Conception du projet, modèles de données avec
-            Spring Data JPA, et API REST construite avec des design patterns
-            solides et des tests JUnit.
+      <article class="case">
+        <div class="case__visual case__visual--lime">
+          <span class="case__brand">Alabali · 2019</span>
+          <span class="case__hook">Une marketplace construite sur des patterns solides.</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tags">Marketplace · Conception d'API</p>
+          <h3>Alabali : une marketplace collaborative avec une API REST bien testée</h3>
+          <p>
+            Une marketplace collaborative mettant en relation acheteurs et
+            vendeurs. Conception du projet, modèles de données avec Spring Data
+            JPA, et API REST construite avec des design patterns solides et des
+            tests JUnit.
           </p>
-          <ul class="card__tech"><li>Java</li><li>Spring Boot</li><li>Angular</li><li>JUnit</li></ul>
-        </article>
-      </div>
-      <p class="projects__more">
-        Plus sur <a href="https://github.com/RedaBenlakehal" target="_blank" rel="noopener">GitHub&nbsp;↗</a>
+          <ul class="case__tech"><li>Java</li><li>Spring Boot</li><li>Angular</li><li>JUnit</li></ul>
+        </div>
+      </article>
+
+      <p class="section__sub" style="margin-top:2rem; text-align:center; margin-left:auto; margin-right:auto;">
+        Plus sur <a href="https://github.com/RedaBenlakehal" target="_blank" rel="noopener" style="color:var(--green-dark); font-weight:600;">GitHub ↗</a>
       </p>
     </section>
 
-    <!-- Education -->
-    <section class="section" id="education">
-      <div class="section__head">
-        <span class="section__num">04.</span>
-        <h2 class="section__title">Formation</h2>
-        <span class="section__rule"></span>
+    <!-- Méthode -->
+    <section class="section section--center" id="method">
+      <h2 class="section__title">Une méthode lisible, du premier échange à la mise en production</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">1</div>
+          <h3>Cadrer</h3>
+          <p>Objectifs, contexte, contraintes et risques.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">2</div>
+          <h3>Concevoir</h3>
+          <p>Architecture propre, arbitrages explicites, plan concret.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">3</div>
+          <h3>Livrer</h3>
+          <p>Cycles courts, tests d'abord, démonstrations et décisions partagées.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">4</div>
+          <h3>Transmettre</h3>
+          <p>Documentation, CI/CD et autonomie de votre équipe.</p>
+        </div>
       </div>
+    </section>
+
+    <!-- À propos -->
+    <div class="band" id="about">
+      <section class="section">
+        <div class="band__portrait">
+          <!-- To use a real photo: replace the span below with
+               <img src="../me.jpg" alt="Mohamed Reda Benlakehal" /> -->
+          <span class="band__portrait-fallback">MRB</span>
+        </div>
+        <div>
+          <p class="band__eyebrow">Aux commandes</p>
+          <h2>Un ingénieur senior, directement impliqué du cadrage à la mise en production</h2>
+          <p>
+            Je suis Mohamed Reda Benlakehal, ingénieur logiciel full-stack avec
+            une forte orientation backend, travaillant principalement dans les
+            écosystèmes Node.js et AWS. Chez Tilia / BNP Personal Finance, j'ai
+            évolué de développeur full-stack vers un rôle de Tech Lead —
+            décisions d'architecture, revues de code, CI/CD, sécurité avec des
+            pentesteurs et mentorat. Titulaire d'un Master en développement web
+            &amp; mobile de l'ESTIAM (Paris), je suis animé par le design
+            logiciel propre et l'amélioration continue.
+          </p>
+          <div class="band__facts">
+            <span><span class="tick">✓</span> 6+ années de développement</span>
+            <span><span class="tick">✓</span> 10+ projets livrés</span>
+            <span><span class="tick">✓</span> Expérience de Tech Lead</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Parcours -->
+    <section class="section" id="experience">
+      <p class="section__eyebrow">Parcours</p>
+      <h2 class="section__title">Mes expériences</h2>
+      <div class="xp">
+        <div class="xp__item">
+          <h3>Développeur Full Stack → Tech Lead</h3>
+          <span class="xp__date">Oct. 2022 – Mars 2025</span>
+          <p class="xp__org">Tilia pour les aidants · BNP Personal Finance</p>
+          <p class="xp__desc">
+            Construction de zéro d'une plateforme serverless d'assistance aux
+            aidants (Node.js, Angular, AWS). Évolution de l'architecture backend
+            pour la scalabilité, mise en place de la CI/CD et de contrôles de
+            sécurité automatisés, collaboration avec des pentesteurs, et
+            leadership de l'équipe en tant que Tech Lead : revues de code,
+            mentorat et décisions techniques.
+          </p>
+          <ul class="xp__tags"><li>Node.js</li><li>Angular</li><li>AWS Serverless</li><li>DynamoDB</li><li>CI/CD</li></ul>
+        </div>
+        <div class="xp__item">
+          <h3>Développeur Full Stack</h3>
+          <span class="xp__date">Depuis 2019</span>
+          <p class="xp__org">42C</p>
+          <p class="xp__desc">
+            Développement full-stack sur des projets clients, avec des solutions
+            web et cloud centrées sur une architecture propre et un code
+            maintenable et bien testé.
+          </p>
+          <ul class="xp__tags"><li>TypeScript</li><li>Nest.js</li><li>React</li><li>AWS</li></ul>
+        </div>
+        <div class="xp__item">
+          <h3>Développeur Backend</h3>
+          <span class="xp__date">Avr. 2019 – Sept. 2019</span>
+          <p class="xp__org">WI-TECH Group</p>
+          <p class="xp__desc">
+            Développement backend — conception et maintenance de services côté
+            serveur et d'APIs.
+          </p>
+          <ul class="xp__tags"><li>Java</li><li>Spring Boot</li><li>APIs REST</li></ul>
+        </div>
+      </div>
+
+      <h2 class="section__title" style="margin-top:4rem;">Formation</h2>
       <div class="edu">
         <div class="edu__item">
-          <div class="edu__head"><h3>Master — Développement Web &amp; Mobile</h3><span>2019 – 2021</span></div>
+          <h3>Master — Développement Web &amp; Mobile</h3>
+          <span>2019 – 2021</span>
           <p class="edu__org">ESTIAM · Paris, France</p>
         </div>
         <div class="edu__item">
-          <div class="edu__head"><h3>Licence Professionnelle — Objets Connectés &amp; Intelligents</h3><span>2018 – 2019</span></div>
+          <h3>Licence Professionnelle — Objets Connectés &amp; Intelligents</h3>
+          <span>2018 – 2019</span>
           <p class="edu__org">Université Paris 8 · Paris, France</p>
         </div>
         <div class="edu__item">
-          <div class="edu__head"><h3>Licence — Informatique</h3><span>2017 – 2018</span></div>
+          <h3>Licence — Informatique</h3>
+          <span>2017 – 2018</span>
           <p class="edu__org">Sorbonne Université · Paris, France</p>
         </div>
         <div class="edu__item">
-          <div class="edu__head"><h3>Informatique (2 ans)</h3><span>2015 – 2017</span></div>
+          <h3>Informatique (2 ans)</h3>
+          <span>2015 – 2017</span>
           <p class="edu__org">Université Abdelhamid Ibn Badis · Mostaganem, Algérie</p>
         </div>
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- Compétences -->
     <section class="section" id="skills">
-      <div class="section__head">
-        <span class="section__num">05.</span>
-        <h2 class="section__title">Compétences &amp; outils</h2>
-        <span class="section__rule"></span>
-      </div>
+      <p class="section__eyebrow">Boîte à outils</p>
+      <h2 class="section__title">Compétences &amp; outils</h2>
       <div class="skills">
         <div class="skills__group">
           <h3>Langages</h3>
@@ -398,45 +397,50 @@
     </section>
 
     <!-- Contact -->
-    <section class="section section--contact" id="contact">
-      <span class="section__num section__num--center">06.</span>
-      <h2 class="contact__title">Me contacter</h2>
-      <p class="contact__text">
-        Je suis actuellement ouvert à de nouvelles opportunités — backend,
-        full-stack ou défis d'architecture. Une question ou envie de travailler
-        ensemble ? Envoyez-moi un message et je vous répondrai rapidement.
-      </p>
-
-      <form class="cform" id="contactForm" action="https://formspree.io/f/xjgnbrvq" method="POST">
-        <!-- Honeypot: hidden from humans; bots that fill it are silently dropped by Formspree -->
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
-        <div class="cform__row">
+    <div class="cta-wrap" id="contact">
+      <section class="cta">
+        <h2>Un défi backend ou full-stack sur votre feuille de route ?</h2>
+        <p>
+          Je suis actuellement ouvert à de nouvelles opportunités — backend,
+          full-stack ou architecture. Parlez-moi de votre projet ou du poste et
+          je vous répondrai rapidement.
+        </p>
+        <form class="cform" id="contactForm" action="https://formspree.io/f/xjgnbrvq" method="POST">
+          <!-- Honeypot: hidden from humans; bots that fill it are silently dropped by Formspree -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
+          <div class="cform__row">
+            <label class="cform__field">
+              <span>Nom</span>
+              <input type="text" name="name" required autocomplete="name" placeholder="Votre nom" />
+            </label>
+            <label class="cform__field">
+              <span>E-mail</span>
+              <input type="email" name="email" required autocomplete="email" placeholder="vous@exemple.com" />
+            </label>
+          </div>
           <label class="cform__field">
-            <span>Nom</span>
-            <input type="text" name="name" required autocomplete="name" placeholder="Votre nom" />
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="Parlez-moi de votre projet ou du poste…"></textarea>
           </label>
-          <label class="cform__field">
-            <span>E-mail</span>
-            <input type="email" name="email" required autocomplete="email" placeholder="vous@exemple.com" />
-          </label>
+          <button type="submit" class="btn btn--primary btn--lg">Envoyer le message</button>
+          <p class="cform__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+        <div class="cta__socials">
+          <a href="https://www.linkedin.com/in/mohamed-reda-benlakehal" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/RedaBenlakehal" target="_blank" rel="noopener">GitHub</a>
         </div>
-        <label class="cform__field">
-          <span>Message</span>
-          <textarea name="message" rows="5" required placeholder="Parlez-moi de votre projet ou du poste…"></textarea>
-        </label>
-        <button type="submit" class="btn btn--primary btn--lg">Envoyer le message</button>
-        <p class="cform__status" id="formStatus" role="status" aria-live="polite"></p>
-      </form>
-
-      <div class="contact__socials">
-        <a href="https://www.linkedin.com/in/mohamed-reda-benlakehal" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/RedaBenlakehal" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer class="footer">
-    <p>Conçu &amp; développé par Mohamed Reda Benlakehal · <span id="year"></span></p>
+    <div class="footer__inner">
+      <p>Conçu &amp; développé par Mohamed Reda Benlakehal · <span id="year"></span></p>
+      <div class="footer__lang">
+        <a href="../" lang="en" hreflang="en">EN</a>
+        <a href="./" class="active" aria-current="page">FR</a>
+      </div>
+    </div>
   </footer>
 
   <script src="../script.js"></script>

@@ -3,28 +3,9 @@
 // ===========================================================
 
 document.addEventListener("DOMContentLoaded", () => {
-  const root = document.documentElement;
-
   // ---- Year in footer ----
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-  // ---- Theme toggle (persisted, gracefully degrades) ----
-  const themeBtn = document.getElementById("themeToggle");
-  const store = {
-    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
-    set(k, v) { try { localStorage.setItem(k, v); } catch { /* ignore */ } },
-  };
-  const saved = store.get("theme");
-  const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
-  root.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
-  if (themeBtn) {
-    themeBtn.addEventListener("click", () => {
-      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      store.set("theme", next);
-    });
-  }
 
   // ---- Mobile nav ----
   const toggle = document.getElementById("navToggle");
@@ -54,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // ---- Scroll-reveal ----
-  const revealables = document.querySelectorAll(".section, .card, .feature");
+  const revealables = document.querySelectorAll(".section, .case, .cta");
   revealables.forEach((el) => el.classList.add("reveal"));
   const io = new IntersectionObserver(
     (entries) => entries.forEach((e) => {
